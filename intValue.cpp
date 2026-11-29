@@ -30,11 +30,12 @@ int main(){
     #endif
 
 
-    
+
     int firstNum = 0;
     int secondNum = 0;
     std::cout << "Введите первое слагаемое: "; std::cin >> firstNum;
     std::cout << "\nВведите второе слагаемое: "; std::cin >> secondNum;
+    
     Int a(firstNum);
     Int b(secondNum);
     Int c;

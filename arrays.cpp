@@ -8,7 +8,7 @@ private:
 
 public:
     Team(const char* n, int a, int b, int c) {
-        std::strcpy(name, n);   // копируем строку в поле
+        std::strcpy(name, n);   
         scores[0] = a;
         scores[1] = b;
         scores[2] = c;
